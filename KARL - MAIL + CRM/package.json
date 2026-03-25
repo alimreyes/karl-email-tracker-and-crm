@@ -1,0 +1,8 @@
+{
+  "name": "karl-mail-intelligence",
+  "version": "1.0.0",
+  "description": "KARL Mail Intelligence Platform",
+  "dependencies": {
+    "@upstash/redis": "^1.34.0"
+  }
+}
